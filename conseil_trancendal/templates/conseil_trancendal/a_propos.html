@@ -1,0 +1,34 @@
+{% extends 'conseil_trancendal/base.html' %}
+{% load static %}
+{% block title %}À propos | Conseil Transcendental{% endblock %}
+{% block content %}
+<main id="contenu">
+    <section class="hero"><div class="hero-inner"><p class="eyebrow">Notre identité institutionnelle</p><h1><span class="gold">À propos du</span><br>Conseil Transcendental</h1><p class="hero-copy">Révéler le potentiel, éveiller la conscience, former des maîtres, transformer les nations.</p><p class="crumb"><a href="{% url 'accueil' %}">Accueil</a> &nbsp;›&nbsp; À propos</p></div></section>
+    <section class="section container" aria-labelledby="vision-title">
+        <h2 class="section-title" id="vision-title">Notre mission &amp; notre vision</h2>
+        <div class="mission-grid">
+            <article class="mission-card"><span class="line-icon" aria-hidden="true">⌂</span><div><h3>Notre mission</h3><p>Révéler et développer le potentiel humain, promouvoir l’éveil intellectuel et spirituel, former des leaders responsables et encourager l’entrepreneuriat, l’autonomie financière, la recherche et l’innovation.</p></div></article>
+            <article class="mission-card"><span class="line-icon" aria-hidden="true">◎</span><div><h3>Notre vision</h3><p>Contribuer à l’émergence d’une nouvelle génération capable de transformer son environnement et de bâtir des sociétés fondées sur la connaissance, l’éthique, la responsabilité et l’innovation.</p></div></article>
+        </div>
+        <article class="founder" id="fondateur">
+            <img src="{% static 'image/IMG-20261227-WA0003.jpg' %}" alt="Obed Grâce Lulendo Esongo, fondateur du Conseil Transcendental">
+            <div><p class="eyebrow">Le fondateur</p><h2>Message du fondateur</h2><h3>Obed Grâce Lulendo Esongo</h3><p>Chercheur en questions existentielles, psychologie et philosophie de la réussite personnelle et collective, étudiant en électrotechnique, diplômé en biochimie, prédicateur, formateur et coach en développement personnel.</p><p>Son engagement repose sur la conviction que la transformation des nations nécessite une transformation profonde de la mentalité, des compétences et de la conscience des individus.</p><strong>Fondateur, Conseil Transcendental</strong></div>
+        </article>
+    </section>
+    <section class="section container" aria-labelledby="values-title">
+        <h2 class="section-title" id="values-title">Nos valeurs fondamentales</h2>
+        <div class="value-grid">
+            <article class="value-card"><h3>Connaissance</h3><p>Rechercher la vérité et développer le savoir.</p></article><article class="value-card"><h3>Discipline</h3><p>Transformer les connaissances en habitudes constructives.</p></article><article class="value-card"><h3>Excellence</h3><p>Rechercher la compétence et la qualité.</p></article><article class="value-card"><h3>Foi</h3><p>Placer les valeurs chrétiennes au cœur de notre orientation spirituelle.</p></article><article class="value-card"><h3>Responsabilité</h3><p>Assumer les conséquences de ses décisions.</p></article><article class="value-card"><h3>Complémentarité</h3><p>Reconnaître que chacun apporte des compétences utiles.</p></article><article class="value-card"><h3>Service</h3><p>Mettre ses capacités au service des autres.</p></article><article class="value-card"><h3>Innovation</h3><p>Proposer des solutions nouvelles aux problèmes existants.</p></article><article class="value-card"><h3>Intégrité</h3><p>Promouvoir la cohérence entre les paroles et les actes.</p></article>
+        </div>
+    </section>
+    <section class="section container" aria-labelledby="philosophy-title">
+        <h2 class="section-title" id="philosophy-title">Notre philosophie et nos ambitions</h2>
+        <p class="section-lead">Chaque personne possède un potentiel à découvrir, développer et orienter vers une contribution utile. L’éducation doit former des personnes capables de réfléchir, comprendre, créer, diriger, entreprendre et résoudre des problèmes. Le Conseil vise à accompagner des personnes autonomes, compétentes et responsables.</p>
+        <p class="section-lead">À court et moyen terme, l’initiative souhaite structurer ses programmes et contribuer à la formation de milliers de jeunes Congolais. À long terme, elle ambitionne de développer un réseau de formation et de collaboration au-delà de la RDC.</p>
+        <h2 class="section-title">Domaines d’intervention</h2>
+        <div class="tag-list"><span class="tag">Psychologie et développement humain</span><span class="tag">Philosophie et questions existentielles</span><span class="tag">Spiritualité et formation biblique</span><span class="tag">Leadership et management</span><span class="tag">Entrepreneuriat et développement économique</span><span class="tag">Sciences, technologies et innovation</span><span class="tag">Panafricanisme et transformation des nations</span></div>
+        <h2 class="section-title">Nos unités de développement</h2>
+        <div class="tag-list"><span class="tag">CT Academia</span><span class="tag">CT Mentoring</span><span class="tag">CT Entreprise</span><span class="tag">CT TV</span></div>
+    </section>
+</main>
+{% endblock %}

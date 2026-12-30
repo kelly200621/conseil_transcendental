@@ -1,54 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conseil Trancendal</title>
-    <style>
-        body {
-            margin: 0%;
-            padding: 0%;
-        }
-   header  { 
-    background-color: rgb(128, 33, 217);
-
-    width: 300 , 400 px;
-    
-    
-
-  }
-  h3 {
-    font-style: normal;
-    font-size: x-large;
-    color: burlywood;
-    text-align: center;
-
-    
-  }
-  .present{
-    height: 200px;
-    width: 400px;
-    border-radius: 20px;
-    box-shadow: 5px 3px 3px  rgb(241, 184, 92);
-    direction: rtl;
-    
-    margin-left: 70;
-    margin-right: 50;
-
-  }
-
-    </style>
-</head>
-
-<body>
-    <header>
-        <h3>Conseil Trancendal</h3>
-        
-    </header><br>
-    <section class="present" >
-        <h3>Presentation</h3>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestias corporis ullam quis veritatis maiores, officia dicta, consectetur quia aliquam pariatur omnis dolorem asperiores vel aperiam est tempore, culpa nesciunt? Error!</p>
+{% extends 'conseil_trancendal/base.html' %}
+{% block title %}Accueil | Conseil Transcendental{% endblock %}
+{% block content %}
+<main id="contenu">
+    <section class="hero">
+        <div class="hero-inner">
+            <p class="eyebrow">Conseil Transcendental · Kinshasa, RDC</p>
+            <h1>Révéler le potentiel.<br>Éveiller la conscience.<br>Former des maîtres.<br>Transformer les nations.</h1>
+            <p class="hero-copy">La redécouverte de soi, déclic vers l’émergence infinie.</p>
+            <p><a class="program-card-link" style="display:inline-block;padding-inline:18px" href="{% url 'programmes' %}">Découvrir nos programmes&nbsp; →</a></p>
+        </div>
     </section>
-
-</body>
-</html>
+    <section class="section container" aria-labelledby="intro-title">
+        <p class="eyebrow" style="color:#98752c">Qui sommes-nous ?</p>
+        <h2 class="section-title" id="intro-title">Une initiative éducative pour révéler le potentiel humain</h2>
+        <p class="section-lead">Fondé par Obed Grâce Lulendo Esongo à Kinshasa, le Conseil Transcendental souhaite contribuer à l’émergence d’une génération consciente, instruite, responsable et capable de participer à la transformation de la société.</p>
+        <div class="mission-grid">
+            <article class="mission-card"><span class="line-icon" aria-hidden="true">◉</span><div><h3>Notre vision</h3><p>Contribuer à l’émergence d’une génération qui transforme son environnement et construit des sociétés fondées sur la connaissance, l’éthique, la responsabilité et l’innovation.</p></div></article>
+            <article class="mission-card"><span class="line-icon" aria-hidden="true">✦</span><div><h3>Notre mission</h3><p>Révéler le potentiel humain, promouvoir l’éveil intellectuel et spirituel, former des leaders responsables et encourager la recherche, l’innovation et l’entrepreneuriat.</p></div></article>
+        </div>
+    </section>
+    <section class="section container" aria-labelledby="domains-title">
+        <p class="eyebrow" style="color:#98752c">Nos domaines</p><h2 class="section-title" id="domains-title">Une approche multidisciplinaire</h2>
+        <div class="tag-list"><span class="tag">Psychologie et développement humain</span><span class="tag">Philosophie</span><span class="tag">Spiritualité chrétienne</span><span class="tag">Leadership et management</span><span class="tag">Entrepreneuriat</span><span class="tag">Sciences et technologies</span><span class="tag">Panafricanisme</span></div>
+    </section>
+    <section class="section container" aria-labelledby="units-title">
+        <p class="eyebrow" style="color:#98752c">Nos unités de développement</p><h2 class="section-title" id="units-title">Quatre axes complémentaires</h2>
+        <div class="card-grid">
+            <article class="program-card"><div class="program-cap"><span class="program-icon">⌘</span><h3>Formation &amp; savoir</h3></div><div class="program-body"><h4>CT Academia</h4><p>Formation intellectuelle, professionnelle, spirituelle et pratique.</p></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon">◎</span><h3>Accompagnement</h3></div><div class="program-body"><h4>CT Mentoring</h4><p>Orientation et développement individuel et professionnel.</p></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon">↗</span><h3>Entrepreneuriat</h3></div><div class="program-body"><h4>CT Entreprise</h4><p>Culture entrepreneuriale et accompagnement des projets économiques.</p></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon">▷</span><h3>Média &amp; diffusion</h3></div><div class="program-body"><h4>CT TV</h4><p>Enseignements, conférences et émissions éducatives.</p></div></article>
+        </div>
+    </section>
+    <section class="section container" aria-labelledby="activities-title">
+        <p class="eyebrow" style="color:#98752c">À découvrir</p><h2 class="section-title" id="activities-title">Formations et activités</h2>
+        <p class="section-lead">Conférences éducatives, séminaires, ateliers pratiques, mentorat, formations en ligne et en présentiel, débats, publications et émissions audiovisuelles.</p>
+        <p><a class="program-card-link" style="display:inline-block;padding-inline:18px" href="{% url 'programmes' %}">Voir les programmes&nbsp; →</a></p>
+    </section>
+</main>
+{% endblock %}

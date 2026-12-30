@@ -1,0 +1,40 @@
+{% extends 'conseil_trancendal/base.html' %}
+{% block title %}Programmes et contact | Conseil Transcendental{% endblock %}
+{% block content %}
+<main id="contenu">
+    <section class="hero"><div class="hero-inner"><p class="eyebrow">Nos programmes d’accompagnement</p><h1><span class="gold">Découvrez nos programmes</span><br>de transformation</h1><p class="hero-copy">Des parcours et activités pour éveiller la conscience, développer les compétences et former des leaders responsables.</p></div></section>
+    <section class="section container" aria-labelledby="programs-title">
+        <h2 class="section-title" id="programs-title">Nos quatre unités de développement</h2>
+        <p class="section-lead">Le Conseil Transcendental est en phase de lancement. Les offres, dates et modalités des programmes seront communiquées par l’administration.</p>
+        <div class="card-grid">
+            <article class="program-card"><div class="program-cap"><span class="program-icon" aria-hidden="true">⌂</span><h3>Formation &amp; savoir</h3></div><div class="program-body"><h4>CT Academia</h4><p>Unité consacrée à la formation intellectuelle, professionnelle, spirituelle et pratique.</p><ul><li>Leadership et management</li><li>Développement personnel</li><li>Entrepreneuriat et marketing digital</li><li>IA, informatique et communication</li><li>Formation biblique, finance et gestion</li></ul></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon" aria-hidden="true">◎</span><h3>Accompagnement personnel</h3></div><div class="program-body"><h4>CT Mentoring</h4><p>Orientation et accompagnement pour découvrir son potentiel, fixer ses objectifs et construire ses projets.</p><ul><li>Développement des compétences</li><li>Construction du leadership</li><li>Progression personnelle et professionnelle</li></ul></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon" aria-hidden="true">↗</span><h3>Leadership &amp; entreprise</h3></div><div class="program-body"><h4>CT Entreprise</h4><p>Promotion de la culture entrepreneuriale et accompagnement des projets économiques.</p><ul><li>Formation entrepreneuriale</li><li>Orientation des porteurs de projets</li><li>Gestion, innovation et développement</li></ul></div></article>
+            <article class="program-card"><div class="program-cap"><span class="program-icon" aria-hidden="true">▷</span><h3>Média &amp; diffusion</h3></div><div class="program-body"><h4>CT TV</h4><p>Plateforme médiatique éducative autour de la spiritualité, de la philosophie, de la psychologie et des enjeux africains.</p><ul><li>Enseignements et conférences</li><li>Émissions et débats</li><li>Industries et systèmes économiques</li></ul></div></article>
+        </div>
+    </section>
+    <section class="section container" aria-labelledby="activities-title">
+        <h2 class="section-title" id="activities-title">Formations &amp; activités</h2>
+        <div class="tag-list"><span class="tag">Leadership</span><span class="tag">Développement personnel</span><span class="tag">Entrepreneuriat</span><span class="tag">Psychologie</span><span class="tag">Philosophie</span><span class="tag">Communication</span><span class="tag">Intelligence artificielle</span><span class="tag">Informatique</span><span class="tag">Formation biblique</span><span class="tag">Marketing digital</span></div>
+        <div class="activity-grid"><div class="activity">Conférences éducatives</div><div class="activity">Séminaires de formation</div><div class="activity">Ateliers pratiques</div><div class="activity">Programmes de mentorat</div><div class="activity">Formations en ligne et en présentiel</div><div class="activity">Débats et publications éducatives</div></div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+            <div class="contact-details"><p class="eyebrow" style="color:#98752c">Contactez-nous</p><h2 id="contact-title">Prendre contact</h2><p>Une question, un projet ou une proposition de partenariat ? Écrivez à l’administration du Conseil Transcendental.</p>
+                <div class="contact-list"><div class="contact-item"><span class="line-icon" aria-hidden="true">⌖</span><div><b>Adresse</b><span>Kinshasa, République démocratique du Congo</span></div></div><div class="contact-item"><span class="line-icon" aria-hidden="true">✉</span><div><b>E-mail</b><span>Utilisez le formulaire pour contacter l’administration.</span></div></div></div>
+                <h3>Réseaux sociaux</h3><div class="social-list" aria-label="Réseaux sociaux à compléter"><span>Facebook · à renseigner</span><span>YouTube · à renseigner</span><span>Instagram · à renseigner</span><span>TikTok · à renseigner</span></div>
+            </div>
+            <form class="contact-form" method="post" action="{% url 'programmes' %}#contact">
+                {% csrf_token %}<h2>Envoyez-nous un message</h2>
+                {% if sent %}<p class="form-success" role="status">Votre message a bien été transmis à l’administration. Merci de nous avoir écrit.</p>{% endif %}
+                {% if form.errors %}<div class="form-errors" role="alert">Vérifiez les champs signalés puis renvoyez votre message.</div>{% endif %}
+                <div class="form-grid"><div class="field"><label for="id_full_name">Nom complet</label>{{ form.full_name }}</div><div class="field"><label for="id_email">Adresse e-mail</label>{{ form.email }}</div></div>
+                <div class="form-grid"><div class="field"><label for="id_phone">Téléphone (facultatif)</label>{{ form.phone }}</div><div class="field"><label for="id_subject">Sujet / motif</label>{{ form.subject }}</div></div>
+                <div class="field"><label for="id_message">Message</label>{{ form.message }}</div>
+                <label class="consent">{{ form.consent }}<span>J’accepte que les informations envoyées soient utilisées pour répondre à ma demande.</span></label>
+                <button class="submit-button" type="submit">Envoyer le message&nbsp; →</button>
+            </form>
+        </div>
+    </section>
+</main>
+{% endblock %}
